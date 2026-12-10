@@ -1,0 +1,11 @@
+{
+  "session-summary": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "..\\.venv\\Scripts\\python.exe hooks\\session_summary.py",
+        "timeout": 10
+      }
+    ]
+  }
+}

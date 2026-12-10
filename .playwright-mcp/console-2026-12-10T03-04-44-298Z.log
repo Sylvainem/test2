@@ -1,0 +1,45 @@
+[      72ms] [WARNING] Allow attribute will take precedence over 'allowfullscreen'. @ https://abmedia.io/meta-muse-guide:842
+[    1168ms] [WARNING] It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior. @ https://embed-cdn.spotifycdn.com/_next/static/chunks/5039.440e19fa157cd73b.js:1
+[    1168ms] [WARNING] com.microsoft.playready.recommendation: Internal testing is highly recommended prior to enabling PlayReady playback on Windows. Failure to do so may cause application instability or playback errors.
+
+Before generating a request, setServerCertificate() must be called with a valid server certificate. Otherwise, generateRequest() could fail. @ https://embed-cdn.spotifycdn.com/_next/static/chunks/5039.440e19fa157cd73b.js:1
+[    1168ms] [WARNING] com.microsoft.playready.recommendation.3000: Internal testing is highly recommended prior to enabling PlayReady playback on Windows. Failure to do so may cause application instability or playback errors.
+
+Before generating a request, setServerCertificate() must be called with a valid server certificate. Otherwise, generateRequest() could fail. @ https://embed-cdn.spotifycdn.com/_next/static/chunks/5039.440e19fa157cd73b.js:1
+[    1277ms] [LOG] JQMIGRATE: Migrate is installed, version 3.4.1 @ https://abmedia.io/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1:2
+[    1464ms] [ERROR] Access to fetch at 'https://main.protico.io/api/ads-recommendation-cached/?roomUrl=https%3A%2F%2Fabmedia.io%2Fmeta-muse-guide&onlyShowOrigin=False&userDevice=desktop&userDeviceType=other&ad_request_id=req_a5d61103-9231-4f0a-89bf-3d9ef013e584&ad_client=scv3_cached_v2&ad_requested_at=1796871885709' from origin 'https://abmedia.io' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://abmedia.io/meta-muse-guide:1
+[    1464ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://main.protico.io/api/ads-recommendation-cached/?roomUrl=https%3A%2F%2Fabmedia.io%2Fmeta-muse-guide&onlyShowOrigin=False&userDevice=desktop&userDeviceType=other&ad_request_id=req_a5d61103-9231-4f0a-89bf-3d9ef013e584&ad_client=scv3_cached_v2&ad_requested_at=1796871885709:1
+[    1467ms] Uncaught (in promise) TypeError: Failed to fetch
+    at addChatBubble (https://main.protico.io/api/v1/abmedia.io/protico-frame.js:6760:18)
+    at <anonymous> (https://main.protico.io/api/v1/abmedia.io/protico-frame.js:7874:5)
+    at <anonymous> (https://main.protico.io/api/v1/abmedia.io/protico-frame.js:7930:3)
+[    1468ms] [LOG] failed to fetch ads data TypeError: Failed to fetch
+    at addChatBubble (https://main.protico.io/api/v1/abmedia.io/protico-frame.js:6760:18)
+    at https://main.protico.io/api/v1/abmedia.io/protico-frame.js:7874:5
+    at https://main.protico.io/api/v1/abmedia.io/protico-frame.js:7930:3 @ https://main.protico.io/api/v1/abmedia.io/protico-frame.js:7417
+[    1605ms] [LOG] i18next: languageChanged zh-TW @ https://cdn.protico.io/static/protico/c8578301197d1d4b74c670eb7f90a2532ee536ef/114.72e3d88d8e22ba5e3aff.chunk.js:102
+[    1605ms] [LOG] i18next: initialized {debug: true, initImmediate: true, ns: Array(1), defaultNS: Array(1), fallbackLng: Array(1)} @ https://cdn.protico.io/static/protico/c8578301197d1d4b74c670eb7f90a2532ee536ef/114.72e3d88d8e22ba5e3aff.chunk.js:102
+[    2155ms] [WARNING] com.microsoft.playready.recommendation: Internal testing is highly recommended prior to enabling PlayReady playback on Windows. Failure to do so may cause application instability or playback errors.
+
+Before generating a request, setServerCertificate() must be called with a valid server certificate. Otherwise, generateRequest() could fail. @ https://embed-cdn.spotifycdn.com/_next/static/chunks/5039.440e19fa157cd73b.js:1
+[    2155ms] [WARNING] com.microsoft.playready.recommendation.3000: Internal testing is highly recommended prior to enabling PlayReady playback on Windows. Failure to do so may cause application instability or playback errors.
+
+Before generating a request, setServerCertificate() must be called with a valid server certificate. Otherwise, generateRequest() could fail. @ https://embed-cdn.spotifycdn.com/_next/static/chunks/5039.440e19fa157cd73b.js:1
+[    2242ms] [WARNING] com.microsoft.playready.recommendation: Internal testing is highly recommended prior to enabling PlayReady playback on Windows. Failure to do so may cause application instability or playback errors.
+
+Before generating a request, setServerCertificate() must be called with a valid server certificate. Otherwise, generateRequest() could fail. @ https://embed-cdn.spotifycdn.com/_next/static/chunks/5039.440e19fa157cd73b.js:1
+[    2243ms] [WARNING] com.microsoft.playready.recommendation.3000: Internal testing is highly recommended prior to enabling PlayReady playback on Windows. Failure to do so may cause application instability or playback errors.
+
+Before generating a request, setServerCertificate() must be called with a valid server certificate. Otherwise, generateRequest() could fail. @ https://embed-cdn.spotifycdn.com/_next/static/chunks/5039.440e19fa157cd73b.js:1
+[    2244ms] [WARNING] com.microsoft.playready.recommendation: Internal testing is highly recommended prior to enabling PlayReady playback on Windows. Failure to do so may cause application instability or playback errors.
+
+Before generating a request, setServerCertificate() must be called with a valid server certificate. Otherwise, generateRequest() could fail. @ https://embed-cdn.spotifycdn.com/_next/static/chunks/5039.440e19fa157cd73b.js:1
+[    2244ms] [WARNING] com.microsoft.playready.recommendation.3000: Internal testing is highly recommended prior to enabling PlayReady playback on Windows. Failure to do so may cause application instability or playback errors.
+
+Before generating a request, setServerCertificate() must be called with a valid server certificate. Otherwise, generateRequest() could fail. @ https://embed-cdn.spotifycdn.com/_next/static/chunks/5039.440e19fa157cd73b.js:1
+[    2793ms] [ERROR] Framing 'https://verify.walletconnect.com/' violates the following Content Security Policy directive: "frame-ancestors https://*.main.protico.io https://main.protico.io https://localhost:* http://localhost:* https://*.localhost:* http://*.localhost:* https://127.0.0.1:* http://127.0.0.1:*". The request has been blocked.
+ @ :1
+[    5156ms] [ERROR] @metamask/detect-provider: Unable to detect window.ethereum. @ https://cdn.protico.io/static/protico/c8578301197d1d4b74c670eb7f90a2532ee536ef/84.e5c82ab3a8f1bc71418c.chunk.js:1
+[    7448ms] [ERROR] Framing 'https://verify.walletconnect.org/' violates the following Content Security Policy directive: "frame-src wc: https://app.openlogin.com https://accounts.google.com https://verify.walletconnect.com https://dev-game.protico.io https://game.protico.io https://js.stripe.com". The request has been blocked.
+ @ https://cdn.protico.io/:1
+[   34645ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://abmedia.io/wp-json/pum/v1/analytics/:1

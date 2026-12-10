@@ -1,0 +1,58 @@
+[    1193ms] [LOG] [Sn Log] initial! @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1194ms] [LOG] [PK.2.0]EmptyAds @ https://pk.bnextmedia.com.tw/activity/183/?uuid=s183-qqZVwA&width=&height=&site=&page=&slug=&member_id=&terms=%5B%7B%22slug%22%3A%22tips%22%2C%22name%22%3A%22%E6%87%89%E7%94%A8%E6%8B%86%E8%A7%A3%22%7D%5D&post=5105&replace_at=&_dc=90947:6
+[    1195ms] [LOG] [Sn Log] initial! @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1229ms] [LOG] [PK.2.0][imp][send] {type: imp, ac: pumpkin_result, site: fc, page: null, slug: null} @ https://pk.bnextmedia.com.tw/activity/106/?uuid=s106-9HsxAx&width=&height=&site=&page=&slug=&member_id=&terms=&post=&replace_at=&_dc=65084:172
+[    1232ms] [LOG] [Sn Log] retrieved cookie sn_uid: a94bca63860d1f7cb32518e7accb9bf4 @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1232ms] [LOG] [Sn Log] use retrieved sn_uid: a94bca63860d1f7cb32518e7accb9bf4 @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1233ms] [LOG] [Sn Log] sent pumpkin_result event @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1236ms] [LOG] [Sn Log] initial! @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1241ms] [LOG] [PK.2.0][imp][send] {type: imp, ac: pumpkin_result, site: other, page: null, slug: null} @ https://pk.bnextmedia.com.tw/activity/200/?uuid=s200-6c4Ekr&width=&height=&site=&page=&slug=&member_id=&terms=%5B%7B%22slug%22%3A%22tips%22%2C%22name%22%3A%22%E6%87%89%E7%94%A8%E6%8B%86%E8%A7%A3%22%7D%5D&post=5105&replace_at=&_dc=18734:172
+[    1246ms] [LOG] [Sn Log] retrieved cookie sn_uid: a94bca63860d1f7cb32518e7accb9bf4 @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1246ms] [LOG] [Sn Log] use retrieved sn_uid: a94bca63860d1f7cb32518e7accb9bf4 @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1246ms] [LOG] [Sn Log] sent pumpkin_result event @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1252ms] [LOG] [Sn Log] initial! @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1252ms] [LOG] [PK.2.0]EmptyAds @ https://pk.bnextmedia.com.tw/activity/153/?uuid=s153-762e2A&width=&height=&site=&page=&slug=&member_id=&terms=&post=&replace_at=&_dc=77047:6
+[    1253ms] [LOG] [Sn Log] initial! @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1256ms] [LOG] [PK.2.0][imp][send] {type: imp, ac: pumpkin_result, site: fc, page: null, slug: null} @ https://pk.bnextmedia.com.tw/activity/106/?uuid=s106-vkJeHV&width=&height=&site=&page=&slug=&member_id=&terms=&post=&replace_at=&_dc=98234:172
+[    1258ms] [LOG] [Sn Log] retrieved cookie sn_uid: a94bca63860d1f7cb32518e7accb9bf4 @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1258ms] [LOG] [Sn Log] use retrieved sn_uid: a94bca63860d1f7cb32518e7accb9bf4 @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1258ms] [LOG] [Sn Log] sent pumpkin_result event @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1260ms] [LOG] [Sn Log] initial! @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1260ms] [LOG] [Sn Log] initial! @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1261ms] [LOG] [Sn Log] initial! @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1261ms] [LOG] [PK.2.0]EmptyAds @ https://pk.bnextmedia.com.tw/activity/111/?uuid=s111-8UQBWX&width=&height=&site=&page=&slug=&member_id=&terms=&post=&replace_at=&_dc=10257:6
+[    1265ms] [LOG] [PK.2.0][imp][send] {type: imp, ac: pumpkin_result, site: other, page: null, slug: null} @ https://pk.bnextmedia.com.tw/activity/157/?uuid=s157-Ak5bOs&width=&height=&site=&page=&slug=&member_id=&terms=&post=&replace_at=&_dc=7052:172
+[    1266ms] [LOG] [Sn Log] retrieved cookie sn_uid: a94bca63860d1f7cb32518e7accb9bf4 @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1267ms] [LOG] [Sn Log] use retrieved sn_uid: a94bca63860d1f7cb32518e7accb9bf4 @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1267ms] [LOG] [Sn Log] sent pumpkin_result event @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1273ms] [LOG] [PK.2.0][imp][send] {type: imp, ac: pumpkin_result, site: fc, page: null, slug: null} @ https://pk.bnextmedia.com.tw/activity/135/?uuid=s135-do7agL&width=&height=&site=&page=&slug=&member_id=&terms=&post=&replace_at=&_dc=16235:172
+[    1279ms] [LOG] [Sn Log] retrieved cookie sn_uid: a94bca63860d1f7cb32518e7accb9bf4 @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1279ms] [LOG] [Sn Log] use retrieved sn_uid: a94bca63860d1f7cb32518e7accb9bf4 @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1279ms] [LOG] [Sn Log] sent pumpkin_result event @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1325ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://certify-js.alexametrics.com/atrk.js:1
+[    1329ms] [LOG] [Sn Log] initial! @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1329ms] [LOG] [Sn Log] retrieved cookie sn_uid: a94bca63860d1f7cb32518e7accb9bf4 @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1329ms] [LOG] [Sn Log] use retrieved sn_uid: a94bca63860d1f7cb32518e7accb9bf4 @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1329ms] [LOG] [Sn Log] sent page_view event @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[    1564ms] [LOG] [DEBUG] 非 prebid 廣告個數 0 @ https://cdn.bnextmedia.com.tw/programmatic/fc/cp_production.js:369
+[    1564ms] [LOG] [DEBUG] prebid 廣告個數 1 @ https://cdn.bnextmedia.com.tw/programmatic/fc/cp_production.js:369
+[    1569ms] [WARNING] [GPT] PubAdsService.enableSingleRequest is deprecated, use googletag.setConfig({singleRequest: ...}) instead.
+https://goo.gle/gpt-message#170 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612070101/pubads_impl.js:23
+[    1824ms] [LOG] [DEBUG] biding 廣告花了 0.254 秒 @ https://cdn.bnextmedia.com.tw/programmatic/fc/cp_production.js:369
+[    1827ms] [WARNING] [GPT] Slot.updateTargetingFromMap is deprecated, use Slot.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#171 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612070101/pubads_impl.js:23
+[    1830ms] [LOG] [DEBUG] prebid 廣告呼叫結束 花了 0.795 秒 @ https://cdn.bnextmedia.com.tw/programmatic/fc/cp_production.js:369
+[    1831ms] [LOG] [debug]detail: [Object] @ https://cdn.bnextmedia.com.tw/programmatic/fc/cp_production.js:365
+[    1861ms] [LOG] fc_m_all_top-96 fetched @ https://cdn.bnextmedia.com.tw/programmatic/fc/cp_production.js:296
+[    1872ms] [LOG] [OM GlobalScripts Early] No scripts configured @ https://cdn-asset.optimonk.com/script.esm/embedded.aca34a1e.js:1
+[    2899ms] [LOG] fc_m_all_top-96 rendered @ https://cdn.bnextmedia.com.tw/programmatic/fc/cp_production.js:300
+[   11339ms] [LOG] [Sn Log] use retrieved sn_uid: a94bca63860d1f7cb32518e7accb9bf4 @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[   11339ms] [LOG] [Sn Log] sent reading_time event @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[   21341ms] [LOG] [Sn Log] use retrieved sn_uid: a94bca63860d1f7cb32518e7accb9bf4 @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[   21342ms] [LOG] [Sn Log] sent reading_time event @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[   31335ms] [LOG] [Sn Log] use retrieved sn_uid: a94bca63860d1f7cb32518e7accb9bf4 @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[   31336ms] [LOG] [Sn Log] sent reading_time event @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[   41333ms] [LOG] [Sn Log] use retrieved sn_uid: a94bca63860d1f7cb32518e7accb9bf4 @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[   41334ms] [LOG] [Sn Log] sent reading_time event @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[   51343ms] [LOG] [Sn Log] use retrieved sn_uid: a94bca63860d1f7cb32518e7accb9bf4 @ https://sn.bnextmedia.com.tw/js/tc.js:1
+[   51344ms] [LOG] [Sn Log] sent reading_time event @ https://sn.bnextmedia.com.tw/js/tc.js:1

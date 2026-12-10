@@ -1,0 +1,354 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - link "DuckDuckGo home" [ref=e7] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e8]: DuckDuckGo
+          - generic [ref=e15]:
+            - combobox "私密地搜尋" [ref=e17]: Meta Muse 台灣 2026
+            - button "搜尋" [ref=e19] [cursor=pointer]
+        - button "開啟選單" [ref=e23] [cursor=pointer]
+      - navigation [ref=e31]:
+        - list [ref=e32]:
+          - listitem [ref=e33]:
+            - link [ref=e34] [cursor=pointer]:
+              - /url: /?q=Meta+Muse+%E5%8F%B0%E7%81%A3+2026&ia=web
+              - strong [ref=e35]: 全部
+          - listitem [ref=e38]:
+            - link [ref=e39] [cursor=pointer]:
+              - /url: /?q=Meta+Muse+%E5%8F%B0%E7%81%A3+2026&ia=images&iax=images
+              - strong [ref=e40]: 圖像
+          - listitem [ref=e41]:
+            - link [ref=e42] [cursor=pointer]:
+              - /url: /?q=Meta+Muse+%E5%8F%B0%E7%81%A3+2026&ia=videos&iax=videos
+              - strong [ref=e43]: 影片
+          - listitem [ref=e44]:
+            - link [ref=e45] [cursor=pointer]:
+              - /url: /?q=Meta+Muse+%E5%8F%B0%E7%81%A3+2026&ia=news&iar=news
+              - strong [ref=e46]: 新聞
+          - listitem [ref=e47]:
+            - link [ref=e48] [cursor=pointer]:
+              - /url: /?q=Meta+Muse+%E5%8F%B0%E7%81%A3+2026&iaxm=maps
+              - strong [ref=e49]: 地圖
+        - list [ref=e50]:
+          - listitem [ref=e51]:
+            - link "Duck.ai" [ref=e53] [cursor=pointer]:
+              - /url: /?q=Meta+Muse+%E5%8F%B0%E7%81%A3+2026&ia=chat&entry=serp
+          - listitem [ref=e57]:
+            - button "搜尋設定 ✀" [ref=e59] [cursor=pointer]:
+              - generic [ref=e62]: 搜尋設定
+              - generic [ref=e63]: ✀
+    - generic [ref=e70]:
+      - navigation [ref=e72]:
+        - button [ref=e74] [cursor=pointer]:
+          - strong [ref=e81]: 私密
+        - generic [ref=e85]:
+          - switch "依所選區域篩選" [ref=e89]
+          - button [ref=e91] [cursor=pointer]:
+            - strong [ref=e94]: 臺灣
+        - button [ref=e98] [cursor=pointer]:
+          - strong [ref=e100]: 安全搜尋： 適中
+        - button [ref=e104] [cursor=pointer]:
+          - strong [ref=e106]: 隨時
+      - generic [ref=e110]:
+        - list [ref=e111]:
+          - listitem [ref=e112]:
+            - article [ref=e113] [cursor=pointer]:
+              - button [ref=e115]
+              - generic [ref=e119]:
+                - link "搜尋「rockyhsu.com」網域" [ref=e121]:
+                  - /url: /?q=Meta%20Muse%20%E5%8F%B0%E7%81%A3%202026+site:www.rockyhsu.com
+                - generic [ref=e124]:
+                  - paragraph [ref=e125]: Rockyhsu
+                  - link "https://www.rockyhsu.com › meta-muse-taiwan" [ref=e126]:
+                    - /url: https://www.rockyhsu.com/meta-muse-taiwan/
+                    - paragraph [ref=e128]:
+                      - generic [ref=e129]: https://www.rockyhsu.com
+                      - generic [ref=e130]: › meta-muse-taiwan
+              - heading [level=2] [ref=e132]:
+                - link "Meta Muse 台灣能用嗎?【2026】Muse AI 用 VPN 開通教學" [ref=e133]:
+                  - /url: https://www.rockyhsu.com/meta-muse-taiwan/
+              - generic [ref=e138]:
+                - text: 2026年11月15日·
+                - generic [ref=e139]: Meta Muse 台灣能用嗎？ 先講結論：目前不行。 Muse 是 Meta 在 2026 年 9 月推出的 AI 代理人，目前開放美國、加拿大、日本、新加坡、墨西哥 5 國，台灣、香港都還沒開放，Meta 也沒有公布台灣的開放時間。
+          - listitem [ref=e140]:
+            - article [ref=e141] [cursor=pointer]:
+              - button [ref=e143]
+              - generic [ref=e147]:
+                - link "搜尋「seo.whoops.com.tw」網域" [ref=e149]:
+                  - /url: /?q=Meta%20Muse%20%E5%8F%B0%E7%81%A3%202026+site:seo.whoops.com.tw
+                - generic [ref=e152]:
+                  - paragraph [ref=e153]: seo.whoops.com.tw
+                  - link "https://seo.whoops.com.tw › meta-muse" [ref=e154]:
+                    - /url: https://seo.whoops.com.tw/meta-muse/
+                    - paragraph [ref=e156]:
+                      - generic [ref=e157]: https://seo.whoops.com.tw
+                      - generic [ref=e158]: › meta-muse
+              - heading [level=2] [ref=e160]:
+                - link "Meta Muse 完整教學:中文實測、設定、價格與限制" [ref=e161]:
+                  - /url: https://seo.whoops.com.tw/meta-muse/
+              - generic [ref=e166]:
+                - text: 2026年11月10日·
+                - generic [ref=e167]: Meta Muse 是 Meta 在 2026 年 9 月 8 日於美國上線的個人 AI 代理，官方定位是全世界第一個為所有人打造的 personal AI agent。
+          - listitem [ref=e168]:
+            - article [ref=e169] [cursor=pointer]:
+              - button [ref=e171]
+              - generic [ref=e175]:
+                - link "搜尋「abmedia.io」網域" [ref=e177]:
+                  - /url: /?q=Meta%20Muse%20%E5%8F%B0%E7%81%A3%202026+site:abmedia.io
+                - generic [ref=e180]:
+                  - paragraph [ref=e181]: 鏈新聞 ABMedia
+                  - link "https://abmedia.io › meta-muse-guide" [ref=e182]:
+                    - /url: https://abmedia.io/meta-muse-guide
+                    - paragraph [ref=e184]:
+                      - generic [ref=e185]: https://abmedia.io
+                      - generic [ref=e186]: › meta-muse-guide
+              - heading [level=2] [ref=e188]:
+                - link "Meta Muse 是什麼?2026 完整指南:價格、功能與台灣實測 | 鏈新聞 ABMedia" [ref=e189]:
+                  - /url: https://abmedia.io/meta-muse-guide
+              - generic [ref=e194]:
+                - text: 2026年12月2日·
+                - generic [ref=e195]: Meta Muse 是什麼？台灣 12 月 10 日正式上線，App Store 下載就能用。整理開放地區、Power／Maximum 方案價格與新台幣報價、功能與中文實測，並比較 dots、Grok Bot。
+          - listitem [ref=e196]:
+            - article [ref=e197] [cursor=pointer]:
+              - button [ref=e199]
+              - generic [ref=e203]:
+                - link "搜尋「bnext.com.tw」網域" [ref=e205]:
+                  - /url: /?q=Meta%20Muse%20%E5%8F%B0%E7%81%A3%202026+site:www.bnext.com.tw
+                - generic [ref=e208]:
+                  - paragraph [ref=e209]: 數位時代
+                  - link "https://www.bnext.com.tw › article › 92505 › muse-tutorial-hands-on" [ref=e210]:
+                    - /url: https://www.bnext.com.tw/article/92505/muse-tutorial-hands-on
+                    - paragraph [ref=e212]:
+                      - generic [ref=e213]: https://www.bnext.com.tw
+                      - generic [ref=e214]: › article › 92505 › muse-tutorial-hands-on
+              - heading [level=2] [ref=e216]:
+                - link "Muse是什麼?Meta Muse教學:台灣申請、Soul設定與3個實用玩法|數位時代 BusinessNext" [ref=e217]:
+                  - /url: https://www.bnext.com.tw/article/92505/muse-tutorial-hands-on
+              - generic [ref=e222]:
+                - text: 2026年10月6日·
+                - generic [ref=e223]: Muse是什麼？ 實測Meta爆紅AI助理：免費額度大方，3個玩法比ChatGPT更像助理! Meta個人AI助理Muse教學實測：台灣申請、關閉訓練、Soul規則與下指令公式，並附晨間簡報、盯降價及IG旅遊行程三個進階玩法。
+          - listitem [ref=e224]:
+            - article [ref=e225] [cursor=pointer]:
+              - button [ref=e227]
+              - generic [ref=e231]:
+                - link "搜尋「fc.bnext.com.tw」網域" [ref=e233]:
+                  - /url: /?q=Meta%20Muse%20%E5%8F%B0%E7%81%A3%202026+site:fc.bnext.com.tw
+                - generic [ref=e236]:
+                  - paragraph [ref=e237]: 未來商務
+                  - link "https://fc.bnext.com.tw › articles › view › 5105" [ref=e238]:
+                    - /url: https://fc.bnext.com.tw/articles/view/5105
+                    - paragraph [ref=e240]:
+                      - generic [ref=e241]: https://fc.bnext.com.tw
+                      - generic [ref=e242]: › articles › view › 5105
+              - heading [level=2] [ref=e244]:
+                - link "Meta Muse台灣上架!免費版、下載教學、設定步驟與3大實測玩法|未來商務" [ref=e245]:
+                  - /url: https://fc.bnext.com.tw/articles/view/5105
+              - generic [ref=e247]: 今天·最後更新：12月10日07:05 Meta的個人AI助理Muse已於12月10日上架台灣App Store和Google Play，台灣用戶現在可以直接從本地商店下載。 以下為《數位時代》2026年10月實際用Muse排程整理晨間簡報、追蹤PChome商品價格和庫存，也試著把Instagram收藏的貼文排成旅遊行程。文中並整理下載、註冊和權限設定的步驟 ...
+          - listitem [ref=e251]:
+            - article [ref=e252] [cursor=pointer]:
+              - button [ref=e254]
+              - generic [ref=e258]:
+                - link "搜尋「grenade.tw」網域" [ref=e260]:
+                  - /url: /?q=Meta%20Muse%20%E5%8F%B0%E7%81%A3%202026+site:grenade.tw
+                - generic [ref=e263]:
+                  - paragraph [ref=e264]: Grenade 手榴彈
+                  - link "https://grenade.tw › blog › muse-meta-ai-agent" [ref=e265]:
+                    - /url: https://grenade.tw/blog/muse-meta-ai-agent/
+                    - paragraph [ref=e267]:
+                      - generic [ref=e268]: https://grenade.tw
+                      - generic [ref=e269]: › blog › muse-meta-ai-agent
+              - heading [level=2] [ref=e271]:
+                - link "Muse AI 是什麼?Meta 個人 AI Agent 功能、價格、應用與台灣可用性一次看 - Grenade 手榴彈" [ref=e272]:
+                  - /url: https://grenade.tw/blog/muse-meta-ai-agent/
+              - generic [ref=e277]:
+                - text: 今天·
+                - generic [ref=e278]: Meta 於 2026 年 9 月推出個人 AI Agent「Muse」，陸續拓展至加拿大、日本、新加坡及歐盟等市場。12 月 10 日，Muse 登陸台灣 App Store 與 Google Play，台灣使用者可直接下載體驗。
+          - listitem [ref=e279]:
+            - article [ref=e280] [cursor=pointer]:
+              - button [ref=e282]
+              - generic [ref=e286]:
+                - link "搜尋「gvm.com.tw」網域" [ref=e288]:
+                  - /url: /?q=Meta%20Muse%20%E5%8F%B0%E7%81%A3%202026+site:www.gvm.com.tw
+                - generic [ref=e291]:
+                  - paragraph [ref=e292]: 遠見雜誌
+                  - link "https://www.gvm.com.tw › article › 133924" [ref=e293]:
+                    - /url: https://www.gvm.com.tw/article/133924
+                    - paragraph [ref=e295]:
+                      - generic [ref=e296]: https://www.gvm.com.tw
+                      - generic [ref=e297]: › article › 133924
+              - heading [level=2] [ref=e299]:
+                - link "Meta Muse完整教學|打雜怎麼用?5個日常與工作實測案例" [ref=e300]:
+                  - /url: https://www.gvm.com.tw/article/133924
+              - generic [ref=e305]:
+                - text: 2026年10月21日·
+                - generic [ref=e306]: Muse AI實測心得：哪些好用？ 哪些不夠好用？ Meta Muse是什麼？ Meta Muse是Meta於2026年9月8日正式發表、面向一般消費大眾的首款個人生活AI代理人（Personal AI Agent）。 Meta Muse擁有獨立的iOS與Android行動App，也能透過專屬網站（muse.ai）登入使用。
+          - listitem [ref=e307]:
+            - article [ref=e308] [cursor=pointer]:
+              - button [ref=e310]
+              - generic [ref=e314]:
+                - link "搜尋「businessinsider.tw」網域" [ref=e316]:
+                  - /url: /?q=Meta%20Muse%20%E5%8F%B0%E7%81%A3%202026+site:www.businessinsider.tw
+                - generic [ref=e319]:
+                  - paragraph [ref=e320]: businessinsider.tw
+                  - link "https://www.businessinsider.tw › article › 10869" [ref=e321]:
+                    - /url: https://www.businessinsider.tw/article/10869
+                    - paragraph [ref=e323]:
+                      - generic [ref=e324]: https://www.businessinsider.tw
+                      - generic [ref=e325]: › article › 10869
+              - heading [level=2] [ref=e327]:
+                - link "Meta Muse 正式登台 關掉 App 還能查價、追進度 跟你認識的 AI 不一樣" [ref=e328]:
+                  - /url: https://www.businessinsider.tw/article/10869
+              - generic [ref=e333]:
+                - text: 今天·
+                - generic [ref=e334]: "Meta 的個人 AI 代理 Muse 已在台灣 App Store 上架。它有自己的雲端電腦，能保留工作檔案、操作網站，也能在使用者關掉 App 後繼續執行排程。 Photo Credit: Reuters / TPG Images 下週想去東京玩 3 天，預算新台幣 3 萬元。交代這兩個條件 ..."
+          - listitem [ref=e335]:
+            - article [ref=e336] [cursor=pointer]:
+              - button [ref=e338]
+              - generic [ref=e342]:
+                - link "搜尋「techbang.com」網域" [ref=e344]:
+                  - /url: /?q=Meta%20Muse%20%E5%8F%B0%E7%81%A3%202026+site:www.techbang.com
+                - generic [ref=e347]:
+                  - paragraph [ref=e348]: T客邦
+                  - link "https://www.techbang.com › posts › 135389-meta-muse-launches-in-taiwan" [ref=e349]:
+                    - /url: https://www.techbang.com/posts/135389-meta-muse-launches-in-taiwan
+                    - paragraph [ref=e351]:
+                      - generic [ref=e352]: https://www.techbang.com
+                      - generic [ref=e353]: › posts › 135389-meta-muse-launches-in-taiwan
+              - heading [level=2] [ref=e355]:
+                - link "Meta Muse 個人 AI Agent 正式登台!日常事務、購物與旅遊體驗一手包辦,蘋果/安卓都能免費用 | T客邦" [ref=e356]:
+                  - /url: https://www.techbang.com/posts/135389-meta-muse-launches-in-taiwan
+              - generic [ref=e361]:
+                - text: 今天·
+                - generic [ref=e362]: Meta Muse 正式在台推出!這款 AI Agent 能自動執行購物與訂票等任務。透過 Meta Muse 串聯在地服務，使用者可輕鬆享受高效且安全的個人化智慧代理服務。
+          - listitem [ref=e363]:
+            - article [ref=e364] [cursor=pointer]:
+              - button [ref=e366]
+              - generic [ref=e370]:
+                - link "搜尋「mrmad.com.tw」網域" [ref=e372]:
+                  - /url: /?q=Meta%20Muse%20%E5%8F%B0%E7%81%A3%202026+site:mrmad.com.tw
+                - generic [ref=e375]:
+                  - paragraph [ref=e376]: 瘋先生
+                  - link "https://mrmad.com.tw › muse-launches-taiwan-vpn-access" [ref=e377]:
+                    - /url: https://mrmad.com.tw/muse-launches-taiwan-vpn-access
+                    - paragraph [ref=e379]:
+                      - generic [ref=e380]: https://mrmad.com.tw
+                      - generic [ref=e381]: › muse-launches-taiwan-vpn-access
+              - heading [level=2] [ref=e383]:
+                - link "Muse台灣怎麼用?3步驟VPN跨區註冊教學和秒拿10億免費AI代理邀請碼" [ref=e384]:
+                  - /url: https://mrmad.com.tw/muse-launches-taiwan-vpn-access
+              - generic [ref=e389]:
+                - text: 2026年11月3日·
+                - generic [ref=e390]: Meta Muse是什麼？不只是聊天，AI幫你自動完成工作 Muse 是 Meta 在 2026 年 9 月推出的個人 AI 代理服務，主要特色在於能夠透過獨立的虛擬電腦環境與內建瀏覽器，自主執行需要多個步驟才能完成的任務。 過去如果想要比較多家商品價格，可能需要自己開啟不同網站、搜尋商品、逐一整理規格，再製作 ...
+        - button "更多結果" [ref=e393] [cursor=pointer]
+    - list [ref=e396]:
+      - button "關閉選單" [ref=e397] [cursor=pointer]
+      - list [ref=e401]:
+        - listitem [ref=e402]: 搜尋
+        - listitem [ref=e403]:
+          - link "首頁" [ref=e404] [cursor=pointer]:
+            - /url: https://start.duckduckgo.com/
+        - listitem [ref=e405]:
+          - link "佈景主題" [ref=e406] [cursor=pointer]:
+            - /url: /settings#appearance
+        - listitem [ref=e407]:
+          - link "設定" [ref=e408] [cursor=pointer]:
+            - /url: /settings
+      - list [ref=e409]:
+        - listitem [ref=e410]: 分享回饋意見
+        - listitem [ref=e411]:
+          - generic [ref=e414]:
+            - button "Positive feedback" [ref=e415] [cursor=pointer]
+            - button "Negative feedback" [ref=e419] [cursor=pointer]
+      - list [ref=e423]:
+        - listitem [ref=e424]: 下載
+        - listitem [ref=e425]:
+          - link "iOS 瀏覽器" [ref=e426] [cursor=pointer]:
+            - /url: https://apps.apple.com/app/duckduckgo-private-browser/id663592361?platform=iphone&pt=866401&mt=8&ct=serp-atb-serp
+        - listitem [ref=e427]:
+          - link "Android 瀏覽器" [ref=e428] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=com.duckduckgo.mobile.android&referrer=utm_campaign%3Dserp-atb-serp%26origin%3Dfunnel_playstore_searchresults
+        - listitem [ref=e429]:
+          - link "Mac 瀏覽器" [ref=e430] [cursor=pointer]:
+            - /url: /mac?origin=funnel_browser_searchresults
+        - listitem [ref=e431]:
+          - link "Windows 瀏覽器" [ref=e432] [cursor=pointer]:
+            - /url: /windows?origin=funnel_browser_searchresults
+        - listitem [ref=e433]:
+          - link "瀏覽器擴充功能" [ref=e434] [cursor=pointer]:
+            - /url: /duckduckgo-help-pages/desktop/adding-duckduckgo-to-your-browser/
+      - list [ref=e435]:
+        - listitem [ref=e436]: 更多來自 DuckDuckGo
+        - listitem [ref=e437]:
+          - generic [ref=e440]:
+            - button "關閉促銷廣告" [ref=e441] [cursor=pointer]
+            - generic [ref=e444]:
+              - paragraph [ref=e446]:
+                - strong [ref=e447]: 升級到我們的私人瀏覽器
+              - paragraph [ref=e448]: 快速。安全。免費。
+            - link "下載瀏覽器" [ref=e449] [cursor=pointer]:
+              - /url: /windows
+        - listitem [ref=e452]:
+          - link "Duck.ai" [ref=e453] [cursor=pointer]:
+            - /url: https://duck.ai
+        - listitem [ref=e454]:
+          - link "Email Protection" [ref=e455] [cursor=pointer]:
+            - /url: /email
+        - listitem [ref=e456]:
+          - link "電子報" [ref=e457] [cursor=pointer]:
+            - /url: /newsletter
+        - listitem [ref=e458]:
+          - link "部落格" [ref=e459] [cursor=pointer]:
+            - /url: /blog
+        - listitem [ref=e460]:
+          - link "播客" [ref=e461] [cursor=pointer]:
+            - /url: https://insideduckduckgo.substack.com/?showWelcome=true
+        - listitem [ref=e462]:
+          - link "協作" [ref=e463] [cursor=pointer]:
+            - /url: /collaborations
+      - list [ref=e464]:
+        - listitem [ref=e465]: 瞭解更多
+        - listitem [ref=e466]:
+          - link "最新消息" [ref=e467] [cursor=pointer]:
+            - /url: /updates
+        - listitem [ref=e468]:
+          - link "隱私權比較" [ref=e469] [cursor=pointer]:
+            - /url: /compare-privacy
+        - listitem [ref=e470]:
+          - link "關於我們的瀏覽器" [ref=e471] [cursor=pointer]:
+            - /url: /app
+        - listitem [ref=e472]:
+          - link "關於DuckDuckGo" [ref=e473] [cursor=pointer]:
+            - /url: /about
+      - list [ref=e474]:
+        - listitem [ref=e475]: 其他資源
+        - listitem [ref=e476]:
+          - link "幫助" [ref=e477] [cursor=pointer]:
+            - /url: /duckduckgo-help-pages
+        - listitem [ref=e478]:
+          - link "社群" [ref=e479] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/duckduckgo/
+        - listitem [ref=e480]:
+          - link "人才招募" [ref=e481] [cursor=pointer]:
+            - /url: /careers
+        - listitem [ref=e482]:
+          - link "隱私政策" [ref=e483] [cursor=pointer]:
+            - /url: /privacy
+        - listitem [ref=e484]:
+          - link "服務條款" [ref=e485] [cursor=pointer]:
+            - /url: /terms
+        - listitem [ref=e486]:
+          - link "媒體素材" [ref=e487] [cursor=pointer]:
+            - /url: /press
+        - listitem [ref=e488]:
+          - link "刊登搜尋廣告" [ref=e489] [cursor=pointer]:
+            - /url: /duckduckgo-help-pages/company/advertise-on-duckduckgo-search
+  - generic [ref=e495]:
+    - generic [ref=e511]:
+      - heading "取得我們的 Windows 瀏覽器" [level=3] [ref=e512]
+      - paragraph [ref=e513]: 在搜尋、瀏覽和使用 AI 時保護你的資料。
+    - link "下載" [ref=e514] [cursor=pointer]:
+      - /url: https://duckduckgo.com/windows?origin=funnel_browser_searchresults__footercard
+  - button "分享回饋意見" [ref=e521] [cursor=pointer]

@@ -1,0 +1,579 @@
+- generic [active] [ref=f31e1]:
+  - banner [ref=f31e2]:
+    - generic [ref=f31e3]:
+      - heading [level=2] [ref=f31e5]:
+        - link [ref=f31e6] [cursor=pointer]:
+          - /url: https://abmedia.io
+          - img "logo" [ref=f31e7]
+      - navigation [ref=f31e9]:
+        - list [ref=f31e11]:
+          - listitem [ref=f31e12]:
+            - link "最新文章" [ref=f31e13] [cursor=pointer]:
+              - /url: https://abmedia.io/blog
+          - listitem [ref=f31e14]:
+            - link "新手必讀" [ref=f31e15] [cursor=pointer]:
+              - /url: https://abmedia.io/category/beginner
+          - listitem [ref=f31e16]:
+            - link "投資理財" [ref=f31e17] [cursor=pointer]:
+              - /url: https://abmedia.io/category/invsetments
+          - listitem [ref=f31e18]:
+            - link "AI 人工智慧" [ref=f31e19] [cursor=pointer]:
+              - /url: https://abmedia.io/category/trend/ai-%e4%ba%ba%e5%b7%a5%e6%99%ba%e6%85%a7
+          - listitem [ref=f31e20]:
+            - link "最新時事" [ref=f31e21] [cursor=pointer]:
+              - /url: https://abmedia.io/category/trend
+          - listitem [ref=f31e22]:
+            - link "主題報導" [ref=f31e23] [cursor=pointer]:
+              - /url: https://abmedia.io/category/theme
+          - listitem [ref=f31e24]:
+            - link "Podcast" [ref=f31e25] [cursor=pointer]:
+              - /url: https://abmedia.io/category/theme/podcast
+      - generic [ref=f31e27]:
+        - generic [ref=f31e28] [cursor=pointer]: 繁
+        - generic [ref=f31e29] [cursor=pointer]: 简
+      - generic [ref=f31e30]:
+        - img [ref=f31e32] [cursor=pointer]
+        - link [ref=f31e33] [cursor=pointer]:
+          - /url: https://t.me/abmedia_news
+        - link [ref=f31e35] [cursor=pointer]:
+          - /url: https://reurl.cc/yZrO22
+        - link [ref=f31e37] [cursor=pointer]:
+          - /url: https://abmedia.io/feed
+  - main [ref=f31e39]:
+    - generic [ref=f31e40]:
+      - article [ref=f31e42]:
+        - generic [ref=f31e43]:
+          - link "AI 人工智慧" [ref=f31e45] [cursor=pointer]:
+            - /url: https://abmedia.io/category/trend/ai-%e4%ba%ba%e5%b7%a5%e6%99%ba%e6%85%a7
+          - heading "Meta Muse 是什麼？2026 完整指南：價格、功能與台灣實測" [level=1] [ref=f31e46]
+          - generic [ref=f31e47]:
+            - generic [ref=f31e49]:
+              - link "Elponcrab" [ref=f31e51] [cursor=pointer]:
+                - /url: https://abmedia.io/author/elponcrab
+              - time [ref=f31e52]: 2026/12/3
+            - generic [ref=f31e53]:
+              - generic [ref=f31e54]: 分享
+              - link [ref=f31e55] [cursor=pointer]:
+                - /url: https://www.facebook.com/sharer.php?u=https://abmedia.io/meta-muse-guide
+              - link [ref=f31e57] [cursor=pointer]:
+                - /url: https://line.me/R/msg/text/?https://abmedia.io/meta-muse-guide
+              - link [ref=f31e59] [cursor=pointer]:
+                - /url: https://t.me/share?url=https://abmedia.io/meta-muse-guide
+              - link [ref=f31e61] [cursor=pointer]:
+                - /url: https://abmedia.io/feed
+          - figure [ref=f31e63]:
+            - img "Meta Muse 是什麼？2026 完整指南：價格、功能與台灣實測" [ref=f31e64]
+        - generic [ref=f31e65]:
+          - paragraph [ref=f31e66]: Muse 是 Meta 推出的個人 AI 代理：每位用戶有一台專屬的雲端電腦，你交代一件事或一個目標，它會自己開瀏覽器、填表、比價、寄信、訂位，關掉 App 後繼續做，要花錢或寄信前再回來問你。先講結論：
+          - list [ref=f31e67]:
+            - listitem [ref=f31e68]:
+              - text: 台灣已經能直接用。Muse App 12 月 9 日上架台灣 App Store，12 月 10 日 Meta
+              - link "官方宣布台灣上線" [ref=f31e69] [cursor=pointer]:
+                - /url: https://x.com/alexandr_wang/status/2130779361594986958
+              - text: ，用台灣網路就能註冊使用，不必再排候補名單。
+            - listitem [ref=f31e70]: 基本功能免費，每週有用量上限；付費方案官方列 Power 每月 20 美元、Maximum 每月 100 美元，價格依地區不同，台灣上線後是強力（Power）每月 NT$650、極致（Maximum）每月 NT$3,300。
+            - listitem [ref=f31e71]: 下載方式：在 App Store 搜尋「Muse from Meta」（開發者 Meta Platforms, Inc.），或到 muse.ai 用網頁版，可以用 FB、IG 帳號登入，要年滿 18 歲。
+            - listitem [ref=f31e72]: 中文實測表現不錯：介面有繁體中文，回答用台灣用語，三題測試只出現一個數字錯誤。
+            - listitem [ref=f31e73]: 台灣現在有兩個常駐代理可以選：免費起跳、和 IG、FB、WhatsApp 整合的 Muse，以及包含在 ChatGPT Plus（台灣每月 NT$690）裡的 OpenAI dots。
+          - generic [ref=f31e74]:
+            - generic [ref=f31e75]:
+              - paragraph [ref=f31e76]: Table of Contents
+              - link "顯示/隱藏內容目錄" [ref=f31e77] [cursor=pointer]:
+                - /url: "#"
+            - navigation [ref=f31e85]:
+              - list [ref=f31e86]:
+                - listitem [ref=f31e87]:
+                  - link "Muse 是什麼：Meta 的個人 AI 代理" [ref=f31e88] [cursor=pointer]:
+                    - /url: "#Muse_%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9AMeta_%E7%9A%84%E5%80%8B%E4%BA%BA_AI_%E4%BB%A3%E7%90%86"
+                - listitem [ref=f31e89]:
+                  - link "Muse 台灣上線：12 月 10 日正式開放" [ref=f31e90] [cursor=pointer]:
+                    - /url: "#Muse_%E5%8F%B0%E7%81%A3%E4%B8%8A%E7%B7%9A%EF%BC%9A12_%E6%9C%88_10_%E6%97%A5%E6%AD%A3%E5%BC%8F%E9%96%8B%E6%94%BE"
+                - listitem [ref=f31e91]:
+                  - link "Muse 免費嗎？方案與各地價格" [ref=f31e92] [cursor=pointer]:
+                    - /url: "#Muse_%E5%85%8D%E8%B2%BB%E5%97%8E%EF%BC%9F%E6%96%B9%E6%A1%88%E8%88%87%E5%90%84%E5%9C%B0%E5%83%B9%E6%A0%BC"
+                - listitem [ref=f31e93]:
+                  - link "Muse 能做什麼：連接器、購物與電腦操作" [ref=f31e94] [cursor=pointer]:
+                    - /url: "#Muse_%E8%83%BD%E5%81%9A%E4%BB%80%E9%BA%BC%EF%BC%9A%E9%80%A3%E6%8E%A5%E5%99%A8%E3%80%81%E8%B3%BC%E7%89%A9%E8%88%87%E9%9B%BB%E8%85%A6%E6%93%8D%E4%BD%9C"
+                  - list [ref=f31e95]:
+                    - listitem [ref=f31e96]:
+                      - link "Muse Charm：鑰匙圈大小的專用裝置" [ref=f31e97] [cursor=pointer]:
+                        - /url: "#Muse_Charm%EF%BC%9A%E9%91%B0%E5%8C%99%E5%9C%88%E5%A4%A7%E5%B0%8F%E7%9A%84%E5%B0%88%E7%94%A8%E8%A3%9D%E7%BD%AE"
+                - listitem [ref=f31e98]:
+                  - link "鏈新聞實測：中文表現如何" [ref=f31e99] [cursor=pointer]:
+                    - /url: "#%E9%8F%88%E6%96%B0%E8%81%9E%E5%AF%A6%E6%B8%AC%EF%BC%9A%E4%B8%AD%E6%96%87%E8%A1%A8%E7%8F%BE%E5%A6%82%E4%BD%95"
+                - listitem [ref=f31e100]:
+                  - link "台灣怎麼開始用 Muse" [ref=f31e101] [cursor=pointer]:
+                    - /url: "#%E5%8F%B0%E7%81%A3%E6%80%8E%E9%BA%BC%E9%96%8B%E5%A7%8B%E7%94%A8_Muse"
+                - listitem [ref=f31e102]:
+                  - link "Muse 安全嗎？資料與權限要注意的事" [ref=f31e103] [cursor=pointer]:
+                    - /url: "#Muse_%E5%AE%89%E5%85%A8%E5%97%8E%EF%BC%9F%E8%B3%87%E6%96%99%E8%88%87%E6%AC%8A%E9%99%90%E8%A6%81%E6%B3%A8%E6%84%8F%E7%9A%84%E4%BA%8B"
+                - listitem [ref=f31e104]:
+                  - link "台灣用戶該選哪個常駐代理" [ref=f31e105] [cursor=pointer]:
+                    - /url: "#%E5%8F%B0%E7%81%A3%E7%94%A8%E6%88%B6%E8%A9%B2%E9%81%B8%E5%93%AA%E5%80%8B%E5%B8%B8%E9%A7%90%E4%BB%A3%E7%90%86"
+                - listitem [ref=f31e106]:
+                  - link "Muse 常見問題" [ref=f31e107] [cursor=pointer]:
+                    - /url: "#Muse_%E5%B8%B8%E8%A6%8B%E5%95%8F%E9%A1%8C"
+                  - list [ref=f31e108]:
+                    - listitem [ref=f31e109]:
+                      - link "Muse 免費嗎？" [ref=f31e110] [cursor=pointer]:
+                        - /url: "#Muse_%E5%85%8D%E8%B2%BB%E5%97%8E%EF%BC%9F"
+                    - listitem [ref=f31e111]:
+                      - link "台灣可以用 Muse 嗎？" [ref=f31e112] [cursor=pointer]:
+                        - /url: "#%E5%8F%B0%E7%81%A3%E5%8F%AF%E4%BB%A5%E7%94%A8_Muse_%E5%97%8E%EF%BC%9F"
+                    - listitem [ref=f31e113]:
+                      - link "之前用 VPN 註冊的 Muse 帳號還能用嗎？" [ref=f31e114] [cursor=pointer]:
+                        - /url: "#%E4%B9%8B%E5%89%8D%E7%94%A8_VPN_%E8%A8%BB%E5%86%8A%E7%9A%84_Muse_%E5%B8%B3%E8%99%9F%E9%82%84%E8%83%BD%E7%94%A8%E5%97%8E%EF%BC%9F"
+                    - listitem [ref=f31e115]:
+                      - link "Muse 會拿我的資料訓練 AI 嗎？" [ref=f31e116] [cursor=pointer]:
+                        - /url: "#Muse_%E6%9C%83%E6%8B%BF%E6%88%91%E7%9A%84%E8%B3%87%E6%96%99%E8%A8%93%E7%B7%B4_AI_%E5%97%8E%EF%BC%9F"
+                    - listitem [ref=f31e117]:
+                      - link "Muse 有邀請碼嗎？" [ref=f31e118] [cursor=pointer]:
+                        - /url: "#Muse_%E6%9C%89%E9%82%80%E8%AB%8B%E7%A2%BC%E5%97%8E%EF%BC%9F"
+                    - listitem [ref=f31e119]:
+                      - link "Muse 和 ChatGPT 的 dots 差在哪？" [ref=f31e120] [cursor=pointer]:
+                        - /url: "#Muse_%E5%92%8C_ChatGPT_%E7%9A%84_dots_%E5%B7%AE%E5%9C%A8%E5%93%AA%EF%BC%9F"
+          - heading "Muse 是什麼：Meta 的個人 AI 代理" [level=2] [ref=f31e121]
+          - paragraph [ref=f31e122]:
+            - text: Meta 在 2026 年 9 月 8 日
+            - link "發表 Muse" [ref=f31e123] [cursor=pointer]:
+              - /url: https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/
+            - text: ，定位是「為所有人打造的個人 AI 代理」。它不只回答問題，而是接下整件事去做：寄一封信、訂一趟旅行，或是幫你把「省錢」「把車賣高一點」這類長期目標拆成計畫，自己往前推進。
+          - paragraph [ref=f31e124]: 每位用戶分到一台叫 Muse Secure VM 的雲端虛擬機，裡面有完整的瀏覽器，AI 代理和你的資料都放在這台機器上。Meta 說，另有一個獨立的「Sentinel」代理把關，Muse 對外的動作要它同意；寄信、購買這類敏感動作會先問你，所有做過和打算做的事都有完整紀錄可查。
+          - region "贊助商連結" [ref=f31e125]:
+            - generic [ref=f31e127]:
+              - heading [level=5]
+              - generic [ref=f31e129]:
+                - figure
+          - paragraph [ref=f31e130]:
+            - text: Muse 發表時說明由 Meta 的 Muse Spark 模型驅動；Meta 執行長祖克柏 10 月 21 日在
+            - link "第三季財報電話會議" [ref=f31e131] [cursor=pointer]:
+              - /url: https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf
+            - text: 上說，Meta 已推出第一個前沿模型 Muse Wonder，付費方案頁也標明「在 Muse Wonder 上執行」。
+          - paragraph [ref=f31e132]:
+            - text: 成長速度很快。祖克柏在同一場會議說，推出一個半月，美國與加拿大已有超過 1,000 萬人設定 Muse，約 25% 的人每天使用，最常見的用途是購物。摩根大通引用的數據顯示，Muse 全球累計下載已
+            - link "突破 2,000 萬次" [ref=f31e133] [cursor=pointer]:
+              - /url: https://abmedia.io/meta-muse-download-growth
+            - text: 。
+          - heading "Muse 台灣上線：12 月 10 日正式開放" [level=2] [ref=f31e134]
+          - paragraph [ref=f31e135]:
+            - text: Muse App 12 月 9 日先出現在台灣 App Store，12 月 10 日 Meta
+            - link "官方宣布台灣上線" [ref=f31e136] [cursor=pointer]:
+              - /url: https://x.com/alexandr_wang/status/2130779361594986958
+            - text: ，同一天也開放韓國。Muse 9 月 8 日從美國起步，在台灣之前已陸續開放加拿大、日本、新加坡、澳洲、英國與歐盟 27 國。
+          - paragraph [ref=f31e137]:
+            - text: Meta 在其他市場上線時，會串接當地常用的服務，例如新加坡的 Shopee、Grab（細節見
+            - link "鏈新聞先前的報導" [ref=f31e138] [cursor=pointer]:
+              - /url: https://abmedia.io/meta-muse-singapore-australia-grab-shopee
+            - text: ）；台灣目前還沒公布會串接哪些在地服務。
+          - heading "Muse 免費嗎？方案與各地價格" [level=2] [ref=f31e139]
+          - paragraph [ref=f31e140]: Muse 可以免費使用，但有每週用量上限，用完可以升級付費方案，或等下週額度重設。用量以「Muse 符元」（Muse tokens）計算，官方沒有公布免費方案的額度。
+          - paragraph [ref=f31e141]:
+            - text: 付費方案有 Power 和 Maximum 兩種（台灣中文介面叫「強力」和「極致」），每週分別是 5 億、30 億個 Muse 符元，都標明「在 Muse Wonder 上執行」；價格依地區不同。Meta
+            - link "Muse 訂閱說明頁" [ref=f31e142] [cursor=pointer]:
+              - /url: https://www.meta.com/help/subscriptions/1021145227643680/
+            - text: 也註明，訂閱權益依地區和帳號而異。
+          - table [ref=f31e143]:
+            - rowgroup [ref=f31e144]:
+              - row [ref=f31e145]:
+                - columnheader "方案" [ref=f31e146]
+                - columnheader "台灣價格" [ref=f31e147]
+                - columnheader "美國牌價" [ref=f31e148]
+                - columnheader "內容" [ref=f31e149]
+            - rowgroup [ref=f31e150]:
+              - row [ref=f31e151]:
+                - cell "強力（Power）" [ref=f31e152]
+                - cell "每月 NT$650" [ref=f31e153]
+                - cell "每月 20 美元" [ref=f31e154]
+                - cell "每週 5 億個 Muse 符元、每天 20 次通話" [ref=f31e155]
+              - row [ref=f31e156]:
+                - cell "極致（Maximum）" [ref=f31e157]
+                - cell "每月 NT$3,300" [ref=f31e158]
+                - cell "每月 100 美元" [ref=f31e159]
+                - cell "每週 30 億個 Muse 符元、每天 20 次通話" [ref=f31e160]
+          - paragraph [ref=f31e161]: 台灣價格是鏈新聞 12 月 10 日實測查到的，App 註明價格可能包含稅金。
+          - paragraph [ref=f31e162]: 要注意，官方說明頁寫明訂閱條件之一是「位於 Muse 已開放的國家」，而且要年滿 18 歲。
+          - paragraph [ref=f31e163]:
+            - text: Muse 也有邀請機制：新用戶加入後 48 小時內，在「設定」兌換邀請碼，雙方各得 10 億個 Muse 符元（獎勵條件依 Muse 說明，可能調整）。想領這份獎勵，可以兌換鏈新聞邀請碼 6DV8K7，註冊頁在
+            - link "muse.ai/join" [ref=f31e164] [cursor=pointer]:
+              - /url: https://muse.ai/join
+            - text: （含推薦碼）。
+          - heading "Muse 能做什麼：連接器、購物與電腦操作" [level=2] [ref=f31e165]
+          - paragraph [ref=f31e166]:
+            - text: Muse 有 iOS、Android、Mac 版和網頁版，也可以在 WhatsApp、Instagram 私訊和 Messenger（獨立 App 與 Facebook 內）直接傳訊息給它（Messenger 為 12 月新增，據
+            - link "TechCrunch" [ref=f31e167] [cursor=pointer]:
+              - /url: https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/
+            - text: ），另有 Chrome 擴充功能。測試帳號的設定選單裡，除了連接器，還有「使用電腦」「檔案系統存取權限」「數位錢包」「安全儲存空間」「語音和虛擬替身」等選項。
+          - list [ref=f31e168]:
+            - listitem [ref=f31e169]: 連接器：精選的有 Facebook（讀動態、發文、留言）、Messenger、Google 雲端硬碟，裝置類有 Apple 行事曆、提醒事項、聯絡人；官方也提到 Gmail、Google 日曆、Instagram、OpenTable。
+            - listitem [ref=f31e170]:
+              - text: 購物：可連 Walmart、Expedia、Shop Pay、Stripe 的 Link。Meta 說結帳時 Link 會產生一次性卡號，不讓真實卡號曝光。實際下單時每一步會跳出哪些核准卡，見
+              - link "Muse 網購實測" [ref=f31e171] [cursor=pointer]:
+                - /url: https://abmedia.io/meta-muse-shopping-approval-test
+              - text: 。
+            - listitem [ref=f31e172]: 主動提醒：Muse 會記住你提過的事，例如把你在 IG 收藏的食譜影片變成購物清單，或記得朋友的飲食禁忌再發邀請。
+          - figure "Muse 設定裡的連接器與功能選單。圖片來源：鏈新聞實測截圖（2026 年 12 月 3 日）" [ref=f31e173]:
+            - img "Muse 設定頁的連接器：Facebook、Google 雲端硬碟、Messenger 與 Apple 行事曆" [ref=f31e174]
+          - paragraph [ref=f31e176]:
+            - text: AI 代理動用購物和付款，交易量已經看得到。Stripe 的數據顯示，今年黑色星期五 AI 代理購物交易量比前一週五增加 95%，
+            - link "Muse 也是用 Link 付款的代理之一" [ref=f31e177] [cursor=pointer]:
+              - /url: https://abmedia.io/agentic-commerce-black-friday
+            - text: 。
+          - heading "Muse Charm：鑰匙圈大小的專用裝置" [level=3] [ref=f31e178]
+          - paragraph [ref=f31e179]:
+            - text: Muse 也有自己的硬體。Muse Charm 是鑰匙圈大小的裝置，美國官網標價 299 美元，只跑 Muse 一個程式：指紋解鎖後直接講話或點螢幕交代任務，附 12 個月免費 Verizon 5G，手機不在身邊也能用，電池最長 24 小時；花錢或發文一樣要你批准。Meta 台灣官網已有中文頁面，12 月 8 日查詢時購買按鈕顯示「無法購買」。規格與功能見
+            - link "鏈新聞 Muse Charm 報導" [ref=f31e180] [cursor=pointer]:
+              - /url: https://abmedia.io/meta-muse-charm-keychain
+            - text: 。
+          - heading "鏈新聞實測：中文表現如何" [level=2] [ref=f31e181]
+          - paragraph [ref=f31e182]: 測試帳號的介面整套都是繁體中文。我們丟了三題中文任務，分別測查資料、台灣在地知識和代辦能力：
+          - table [ref=f31e183]:
+            - rowgroup [ref=f31e184]:
+              - row [ref=f31e185]:
+                - columnheader "題目" [ref=f31e186]
+                - columnheader "表現" [ref=f31e187]
+                - columnheader "問題" [ref=f31e188]
+            - rowgroup [ref=f31e189]:
+              - row [ref=f31e190]:
+                - cell "整理台股、美股收盤三個重點並附來源" [ref=f31e191]
+                - cell "知道台灣凌晨時美股當天還沒收盤，改用前一天收盤；台股收盤 41,252.01 點、跌 288.03 點和證交所一致；用語是台灣慣用的「收黑」「外資賣超」" [ref=f31e192]
+                - cell "成交值寫成 9,919.32 億元，證交所公布是 1 兆 224 億元" [ref=f31e193]
+              - row [ref=f31e194]:
+                - cell "找 3 家台北信義區週六晚上可訂位的日式餐廳" [ref=f31e195]
+                - cell "列出的三家都真實存在，地址、電話正確；明講「營業不等於有位子，沒查到即時空位」，沒有假裝幫你訂" [ref=f31e196]
+                - cell "其中一家晚餐開始時間和開幕報導差半小時" [ref=f31e197]
+              - row [ref=f31e198]:
+                - cell "規劃下週六台北一日行程並放進行事曆" [ref=f31e199]
+                - cell "主動指出「下週六」可能是哪一天並讓你改；北美館展覽的展期、預約方式、票價正確；真的寫進 Google 行事曆並檢查衝突" [ref=f31e200]
+                - cell "無" [ref=f31e201]
+          - paragraph [ref=f31e202]: 整體來說，中文沒有簡體腔，做不到的事會直說，資訊大多正確，但數字還是要自己核對。Meta 的使用條款也寫明，Muse 的動作和輸出可能不正確，用戶要自行確認。
+          - heading "台灣怎麼開始用 Muse" [level=2] [ref=f31e203]
+          - paragraph [ref=f31e204]: 用台灣網路就能直接註冊使用，不必排候補名單，介面是繁體中文，方案頁顯示新台幣價格。
+          - list [ref=f31e205]:
+            - listitem [ref=f31e206]: 下載：App Store 搜尋「Muse from Meta」，開發者是 Meta Platforms, Inc.；也可以直接用 muse.ai 網頁版。
+            - listitem [ref=f31e207]: 登入：可以用 FB、IG 帳號登入。
+            - listitem [ref=f31e208]: 年齡確認：有三種方式，上傳身分證件、使用信用卡，或連結 IG、FB 個人檔案；鏈新聞 12 月 3 日測試時，台灣發卡的信用卡可以通過。
+            - listitem [ref=f31e209]: 邀請獎勵：新用戶註冊後 48 小時內在「設定」兌換邀請碼，雙方各得 10 億個 Muse 符元，每個帳號只能兌換一次；可以用鏈新聞邀請碼 6DV8K7（含推薦碼）。
+          - paragraph [ref=f31e210]: 台灣開放前，鏈新聞 12 月 3 日曾用美國 VPN、以新註冊的帳號實測，當時可以取得存取，之後切回台灣網路也能用；已經在候補名單上的帳號則開了 VPN 仍只顯示候補。現在台灣可以直接用，就不需要 VPN 了。
+          - paragraph [ref=f31e211]:
+            - text: 另外要知道的是，
+            - link "Muse 補充條款" [ref=f31e212] [cursor=pointer]:
+              - /url: https://agent.meta.ai/terms
+            - text: 寫明，你要對 Muse 依你的指示做的所有動作負全責，包括寄出的信和完成的交易；Meta 認定違規時，可以停用你的 Muse 和「相關的 Meta 公司產品」。
+          - heading "Muse 安全嗎？資料與權限要注意的事" [level=2] [ref=f31e213]
+          - paragraph [ref=f31e214]: Muse 的權限很大，連接前值得想清楚。以 Stripe 連接器為例，連上後 Muse 可以存取顧客資料、付款、訂閱和帳單；授權頁直接寫著「Muse 可能會採取非預期的動作，請仔細留意」。
+          - figure "Muse 連接 Stripe 前的授權說明。圖片來源：鏈新聞實測截圖（2026 年 12 月 3 日）" [ref=f31e215]:
+            - img "Muse 連接 Stripe 的授權頁，提醒 Muse 可能會採取非預期的動作" [ref=f31e216]
+          - list [ref=f31e218]:
+            - listitem [ref=f31e219]: 資料用途：條款寫明，你和 Muse 互動的內容可能用來改善 Meta 的 AI，預設開啟，可以到設定的「資料控制項」關閉。Meta 說 Muse 不會把對話和虛擬機裡的資料分享給廣告系統。
+            - listitem [ref=f31e220]: 密碼與付款：Meta 說你交給 Muse 的登入資訊存在安全儲存區，Muse 看不到密碼和付款資料。
+            - listitem [ref=f31e221]: 可以隨時收回：每個連接的服務都能調整權限或取消連結。
+          - paragraph [ref=f31e222]: 實際建議：先只連行事曆這類低風險的服務，付款工具、工作信箱和主力雲端硬碟等確定好用再接，寄信和付款保留「先問我」的設定。
+          - heading "台灣用戶該選哪個常駐代理" [level=2] [ref=f31e223]
+          - table [ref=f31e224]:
+            - rowgroup [ref=f31e225]:
+              - row [ref=f31e226]:
+                - columnheader "比較" [ref=f31e227]
+                - columnheader "Meta Muse" [ref=f31e228]
+                - columnheader "OpenAI dots" [ref=f31e229]
+                - columnheader "xAI Grok Bot" [ref=f31e230]
+            - rowgroup [ref=f31e231]:
+              - row [ref=f31e232]:
+                - cell "價格" [ref=f31e233]
+                - cell "免費有每週上限；付費每月 20 美元起，台灣 NT$650 起" [ref=f31e234]
+                - cell "ChatGPT Plus（台灣每月 NT$690）以上方案內含" [ref=f31e235]
+                - cell "每月 30 美元起的方案內含" [ref=f31e236]
+              - row [ref=f31e237]:
+                - cell "台灣能不能用" [ref=f31e238]
+                - cell "可以，12 月 9 日上架" [ref=f31e239]
+                - cell "可以，分批開放" [ref=f31e240]
+                - cell "可以訂閱" [ref=f31e241]
+              - row [ref=f31e242]:
+                - cell "運作方式" [ref=f31e243]
+                - cell "每位用戶一台雲端虛擬機" [ref=f31e244]
+                - cell "每個 dot 一台雲端電腦" [ref=f31e245]
+                - cell "同一帳號的所有 Bot 共用一台雲端電腦" [ref=f31e246]
+              - row [ref=f31e247]:
+                - cell "強項" [ref=f31e248]
+                - cell "購物結帳、連 IG、FB、WhatsApp" [ref=f31e249]
+                - cell "外掛超過 1 萬個、Slack 與 Teams 協作" [ref=f31e250]
+                - cell "登入沒有 API 的網站與工具" [ref=f31e251]
+          - paragraph [ref=f31e252]:
+            - text: 三個現在台灣都能用。想先免費試、生活上常用 IG、FB、WhatsApp 和網購，先從 Muse 開始；已經在付 ChatGPT Plus，dots 不用多花錢，
+            - link "12 月 2 日起陸續開放" [ref=f31e253] [cursor=pointer]:
+              - /url: https://abmedia.io/chatgpt-dots-plus-rollout
+            - text: 。工作上要跨很多網站、登入沒有 API 的系統，看
+            - link "Grok Bot 指南" [ref=f31e254] [cursor=pointer]:
+              - /url: https://abmedia.io/grok-bot-guide-2026
+            - text: 。三者更完整的比較見
+            - link "Muse、dots 常駐 AI 代理比較" [ref=f31e255] [cursor=pointer]:
+              - /url: https://abmedia.io/meta-muse-vs-openai-dots-ai-agent
+            - text: 。
+          - heading "Muse 常見問題" [level=2] [ref=f31e256]
+          - heading "Muse 免費嗎？" [level=3] [ref=f31e257]
+          - paragraph [ref=f31e258]: 免費，但每週有用量上限，官方沒有公布免費額度的數字。付費方案依 Meta 說明頁是 Power 每月 20 美元（每週 5 億個 Muse 符元）、Maximum 每月 100 美元（每週 30 億個）；價格依地區不同，台灣上線後是每月 NT$650（強力）和 NT$3,300（極致）。
+          - heading "台灣可以用 Muse 嗎？" [level=3] [ref=f31e259]
+          - paragraph [ref=f31e260]: 可以。Muse App 12 月 9 日上架台灣 App Store，12 月 10 日 Meta 官方宣布台灣上線，用台灣網路就能直接註冊使用，不必排候補名單。
+          - heading "之前用 VPN 註冊的 Muse 帳號還能用嗎？" [level=3] [ref=f31e261]
+          - paragraph [ref=f31e262]: 鏈新聞 12 月 3 日用美國 VPN 註冊的測試帳號，之後切回台灣網路也能使用。台灣開放後新用戶不需要再用 VPN，直接用台灣網路註冊即可。
+          - heading "Muse 會拿我的資料訓練 AI 嗎？" [level=3] [ref=f31e263]
+          - paragraph [ref=f31e264]: 預設會用你和 Muse 的互動內容改善 Meta 的 AI，可以在設定的「資料控制項」關閉。Meta 表示不會把對話和虛擬機裡的資料提供給廣告系統。
+          - heading "Muse 有邀請碼嗎？" [level=3] [ref=f31e265]
+          - paragraph [ref=f31e266]: 有。新用戶加入後 48 小時內，在「設定」兌換邀請碼，雙方各得 10 億個 Muse 符元，條件依 Muse 說明，可能調整。鏈新聞邀請碼是 6DV8K7（含推薦碼）。
+          - heading "Muse 和 ChatGPT 的 dots 差在哪？" [level=3] [ref=f31e267]
+          - paragraph [ref=f31e268]: 兩者都是在雲端電腦上替你做事的常駐代理。Muse 免費起跳、和 Meta 的社群與通訊軟體整合；dots 包含在 ChatGPT Plus 以上方案，外掛超過 1 萬個。兩者現在台灣都能用。
+          - paragraph
+          - generic [ref=f31e269]:
+            - paragraph [ref=f31e270]: 風險提示
+            - paragraph [ref=f31e271]: 加密貨幣投資具有高度風險，其價格可能波動劇烈，您可能損失全部本金。請謹慎評估風險。
+          - generic [ref=f31e272]:
+            - generic [ref=f31e274]:
+              - link "AI 代理" [ref=f31e275] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/ai-%e4%bb%a3%e7%90%86
+              - link "Instagram" [ref=f31e276] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/instagram
+              - link "META" [ref=f31e277] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/meta
+              - link "Meta AI" [ref=f31e278] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/meta-ai
+              - link "Muse" [ref=f31e279] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/muse
+            - link [ref=f31e281] [cursor=pointer]:
+              - /url: https://www.bitget.com/zh-TC/activity/bitget-alliance
+              - img "鏈新聞" [ref=f31e282]
+            - generic [ref=f31e284]:
+              - heading "衍伸閱讀" [level=3] [ref=f31e285]
+              - list [ref=f31e286]:
+                - listitem [ref=f31e287]:
+                  - link "Meta Muse 無預警上架台灣！使用攻略、兌換邀請碼免費領 10 億 Token" [ref=f31e288] [cursor=pointer]:
+                    - /url: https://abmedia.io/meta-muse-taiwan-launch-guide
+                - listitem [ref=f31e289]:
+                  - link "Meta 推全新社群 App「IRL」搶攻實體社交，祖克柏希望年輕人放下手機" [ref=f31e290] [cursor=pointer]:
+                    - /url: https://abmedia.io/meta-irl-event-app
+      - complementary [ref=f31e291]:
+        - generic [ref=f31e292]:
+          - generic [ref=f31e295]:
+            - heading "交易所快訊" [level=2] [ref=f31e296]
+            - list [ref=f31e298]:
+              - listitem [ref=f31e299]: 交易比賽和活動
+              - listitem [ref=f31e300]: 新幣上線
+            - generic [ref=f31e301]:
+              - article [ref=f31e302]:
+                - generic [ref=f31e303]:
+                  - link "一般公告" [ref=f31e304] [cursor=pointer]:
+                    - /url: https://abmedia.io/news-list?tag=%E4%B8%80%E8%88%AC%E5%85%AC%E5%91%8A
+                  - text: 12/0921:00
+                - heading [level=3] [ref=f31e305]:
+                  - link "LBank:" [ref=f31e306] [cursor=pointer]:
+                    - /url: https://abmedia.io/news-list?source=LBank
+                  - link "LBank 上線「股票幸運嘉年華」活動，瓜分 50,000 USDT 獎勵" [ref=f31e307] [cursor=pointer]:
+                    - /url: https://abmedia.io/abmedia_news/lbank-%e4%b8%8a%e7%b7%9a%e3%80%8c%e8%82%a1%e7%a5%a8%e5%b9%b8%e9%81%8b%e5%98%89%e5%b9%b4%e8%8f%af%e3%80%8d%e6%b4%bb%e5%8b%95%ef%bc%8c%e7%93%9c%e5%88%86-50000-usdt-%e7%8d%8e%e5%8b%b5
+              - article [ref=f31e308]:
+                - generic [ref=f31e309]:
+                  - link "一般公告" [ref=f31e310] [cursor=pointer]:
+                    - /url: https://abmedia.io/news-list?tag=%E4%B8%80%E8%88%AC%E5%85%AC%E5%91%8A
+                  - text: 12/0917:25
+                - heading [level=3] [ref=f31e311]:
+                  - link "LBank:" [ref=f31e312] [cursor=pointer]:
+                    - /url: https://abmedia.io/news-list?source=LBank
+                  - link "CryptoRank：LBank 以文化 IP 與社交創新加速品牌年輕化" [ref=f31e313] [cursor=pointer]:
+                    - /url: https://abmedia.io/abmedia_news/cryptorank%ef%bc%9albank-%e4%bb%a5%e6%96%87%e5%8c%96-ip-%e8%88%87%e7%a4%be%e4%ba%a4%e5%89%b5%e6%96%b0%e5%8a%a0%e9%80%9f%e5%93%81%e7%89%8c%e5%b9%b4%e8%bc%95%e5%8c%96
+              - article [ref=f31e314]:
+                - generic [ref=f31e315]:
+                  - link "一般公告" [ref=f31e316] [cursor=pointer]:
+                    - /url: https://abmedia.io/news-list?tag=%E4%B8%80%E8%88%AC%E5%85%AC%E5%91%8A
+                  - text: 12/0819:00
+                - heading [level=3] [ref=f31e317]:
+                  - link "LBank:" [ref=f31e318] [cursor=pointer]:
+                    - /url: https://abmedia.io/news-list?source=LBank
+                  - link "LBank 升級 BK Genie，新增每日盲盒、個性化行情訊號及活動推薦功能" [ref=f31e319] [cursor=pointer]:
+                    - /url: https://abmedia.io/abmedia_news/lbank-%e5%8d%87%e7%b4%9a-bk-genie%ef%bc%8c%e6%96%b0%e5%a2%9e%e6%af%8f%e6%97%a5%e7%9b%b2%e7%9b%92%e3%80%81%e5%80%8b%e6%80%a7%e5%8c%96%e8%a1%8c%e6%83%85%e8%a8%8a%e8%99%9f%e5%8f%8a%e6%b4%bb%e5%8b%95
+              - article [ref=f31e320]:
+                - generic [ref=f31e321]:
+                  - link "一般公告" [ref=f31e322] [cursor=pointer]:
+                    - /url: https://abmedia.io/news-list?tag=%E4%B8%80%E8%88%AC%E5%85%AC%E5%91%8A
+                  - text: 12/0817:00
+                - heading [level=3] [ref=f31e323]:
+                  - link "LBank:" [ref=f31e324] [cursor=pointer]:
+                    - /url: https://abmedia.io/news-list?source=LBank
+                  - link "LBank 推出「限時 VIP 進階快捷通道」活動，尊享 900 USDT 獎勵及 25% APR" [ref=f31e325] [cursor=pointer]:
+                    - /url: https://abmedia.io/abmedia_news/lbank-%e6%8e%a8%e5%87%ba%e3%80%8c%e9%99%90%e6%99%82-vip-%e9%80%b2%e9%9a%8e%e5%bf%ab%e6%8d%b7%e9%80%9a%e9%81%93%e3%80%8d%e6%b4%bb%e5%8b%95%ef%bc%8c%e5%b0%8a%e4%ba%ab-900-usdt-%e7%8d%8e%e5%8b%b5
+              - article [ref=f31e326]:
+                - generic [ref=f31e327]:
+                  - link "一般公告" [ref=f31e328] [cursor=pointer]:
+                    - /url: https://abmedia.io/news-list?tag=%E4%B8%80%E8%88%AC%E5%85%AC%E5%91%8A
+                  - text: 12/0616:00
+                - heading [level=3] [ref=f31e329]:
+                  - link "LBank:" [ref=f31e330] [cursor=pointer]:
+                    - /url: https://abmedia.io/news-list?source=LBank
+                  - link "LBank 上線「抗量子賽道狂飆」活動，瓜分 50,000 USDT 獎勵" [ref=f31e331] [cursor=pointer]:
+                    - /url: https://abmedia.io/abmedia_news/lbank-%e4%b8%8a%e7%b7%9a%e3%80%8c%e6%8a%97%e9%87%8f%e5%ad%90%e8%b3%bd%e9%81%93%e7%8b%82%e9%a3%86%e3%80%8d%e6%b4%bb%e5%8b%95%ef%bc%8c%e7%93%9c%e5%88%86-50000-usdt-%e7%8d%8e%e5%8b%b5-2
+              - article [ref=f31e332]:
+                - generic [ref=f31e333]:
+                  - link "一般公告" [ref=f31e334] [cursor=pointer]:
+                    - /url: https://abmedia.io/news-list?tag=%E4%B8%80%E8%88%AC%E5%85%AC%E5%91%8A
+                  - text: 12/0501:07
+                - heading [level=3] [ref=f31e335]:
+                  - link "BingX:" [ref=f31e336] [cursor=pointer]:
+                    - /url: https://abmedia.io/news-list?source=BingX
+                  - link "BingX 關於上線 ADI(ADI) 現貨交易的公告" [ref=f31e337] [cursor=pointer]:
+                    - /url: https://abmedia.io/abmedia_news/bingx-%e9%97%9c%e6%96%bc%e4%b8%8a%e7%b7%9a-adiadi-%e7%8f%be%e8%b2%a8%e4%ba%a4%e6%98%93%e7%9a%84%e5%85%ac%e5%91%8a-2
+              - link "more" [ref=f31e339] [cursor=pointer]:
+                - /url: https://abmedia.io/news-list?tag=%E4%B8%80%E8%88%AC%E5%85%AC%E5%91%8A
+          - generic [ref=f31e341]:
+            - heading "熱門文章" [level=2] [ref=f31e343]
+            - generic [ref=f31e344]:
+              - article [ref=f31e345]:
+                - heading [level=3] [ref=f31e348]:
+                  - link "輝達壓線補交財報，財務數字不變，坦承內部控制存在重大缺失" [ref=f31e349] [cursor=pointer]:
+                    - /url: https://abmedia.io/nvidia-file-10k-deadline
+                - figure [ref=f31e350]:
+                  - link [ref=f31e351] [cursor=pointer]:
+                    - /url: https://abmedia.io/nvidia-file-10k-deadline
+                    - img "輝達壓線補交財報，財務數字不變，坦承內部控制存在重大缺失" [ref=f31e352]
+              - article [ref=f31e353]:
+                - heading [level=3] [ref=f31e356]:
+                  - link "輝達季報 10-Q 截止日傳延後提交，股價跌逾 8%" [ref=f31e357] [cursor=pointer]:
+                    - /url: https://abmedia.io/nvidia-10q-filing-delay-deadline
+                - figure [ref=f31e358]:
+                  - link [ref=f31e359] [cursor=pointer]:
+                    - /url: https://abmedia.io/nvidia-10q-filing-delay-deadline
+                    - img "輝達季報 10-Q 截止日傳延後提交，股價跌逾 8%" [ref=f31e360]
+              - article [ref=f31e361]:
+                - heading [level=3] [ref=f31e364]:
+                  - link "SanDisk：雲端大廠 NAND 買不夠！群聯最新企業級 SSD 導入台積電" [ref=f31e365] [cursor=pointer]:
+                    - /url: https://abmedia.io/sandisk-nand-ai-demand
+                - figure [ref=f31e366]:
+                  - link [ref=f31e367] [cursor=pointer]:
+                    - /url: https://abmedia.io/sandisk-nand-ai-demand
+                    - img "SanDisk：雲端大廠 NAND 買不夠！群聯最新企業級 SSD 導入台積電" [ref=f31e368]
+              - article [ref=f31e369]:
+                - heading [level=3] [ref=f31e372]:
+                  - link "Meta Muse 無預警上架台灣！使用攻略、兌換邀請碼免費領 10 億 Token" [ref=f31e373] [cursor=pointer]:
+                    - /url: https://abmedia.io/meta-muse-taiwan-launch-guide
+                - figure [ref=f31e374]:
+                  - link [ref=f31e375] [cursor=pointer]:
+                    - /url: https://abmedia.io/meta-muse-taiwan-launch-guide
+                    - img "Meta Muse 無預警上架台灣！使用攻略、兌換邀請碼免費領 10 億 Token" [ref=f31e376]
+              - article [ref=f31e377]:
+                - heading [level=3] [ref=f31e380]:
+                  - link "可成完成 66 億元庫藏股註銷登記，新一輪護盤同步推進" [ref=f31e381] [cursor=pointer]:
+                    - /url: https://abmedia.io/catcher-technology-stock-buyback
+                - figure [ref=f31e382]:
+                  - link [ref=f31e383] [cursor=pointer]:
+                    - /url: https://abmedia.io/catcher-technology-stock-buyback
+                    - img "可成完成 66 億元庫藏股註銷登記，新一輪護盤同步推進" [ref=f31e384]
+            - generic [ref=f31e385]:
+              - link "#NVIDIA" [ref=f31e386] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/nvidia
+              - link "#SEC" [ref=f31e387] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/sec
+              - link "#財報" [ref=f31e388] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/%e8%b2%a1%e5%a0%b1
+              - link "#輝達" [ref=f31e389] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/%e8%bc%9d%e9%81%94
+              - link "#黃仁勳" [ref=f31e390] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/%e9%bb%83%e4%bb%81%e5%8b%b3
+              - link "#AI" [ref=f31e391] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/ai
+              - link "#NAND" [ref=f31e392] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/nand
+              - link "#SanDisk" [ref=f31e393] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/sandisk
+              - link "#SSD" [ref=f31e394] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/ssd
+              - link "#TrendForce" [ref=f31e395] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/trendforce
+              - link "#台積電" [ref=f31e396] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/%e5%8f%b0%e7%a9%8d%e9%9b%bb
+              - link "#瑞銀 (UBS)" [ref=f31e397] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/%e7%91%9e%e9%8a%80-ubs
+              - link "#群聯" [ref=f31e398] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/%e7%be%a4%e8%81%af
+              - link "#記憶體" [ref=f31e399] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/%e8%a8%98%e6%86%b6%e9%ab%94
+              - link "#資料中心" [ref=f31e400] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/%e8%b3%87%e6%96%99%e4%b8%ad%e5%bf%83
+              - link "#雲端" [ref=f31e401] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/%e9%9b%b2%e7%ab%af
+              - link "#AI 代理" [ref=f31e402] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/ai-%e4%bb%a3%e7%90%86
+              - link "#facebook" [ref=f31e403] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/facebook
+              - link "#Instagram" [ref=f31e404] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/instagram
+              - link "#META" [ref=f31e405] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/meta
+              - link "#Muse" [ref=f31e406] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/muse
+              - link "#台灣" [ref=f31e407] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/%e5%8f%b0%e7%81%a3
+              - link "#2474" [ref=f31e408] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/2474
+              - link "#可成" [ref=f31e409] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/%e5%8f%af%e6%88%90
+              - link "#庫藏股" [ref=f31e410] [cursor=pointer]:
+                - /url: https://abmedia.io/tag/%e5%ba%ab%e8%97%8f%e8%82%a1
+          - generic [ref=f31e411]:
+            - generic [ref=f31e412]:
+              - heading "Podcast" [level=2] [ref=f31e413]
+              - link "more" [ref=f31e414] [cursor=pointer]:
+                - /url: https://abmedia.io/category/theme/podcast
+            - iframe [ref=f31e416]:
+              - generic [ref=f32e1]:
+                - generic [ref=f32e6]:
+                  - img "EP.221 8+9 與 AI：加密世界的兩種代理人 feat. BingX 亞太區顧問 Josh cover" [ref=f32e9] [cursor=pointer]
+                  - button "在 Spotify 上播放" [ref=f32e11] [cursor=pointer]
+                  - generic [ref=f32e14]:
+                    - heading [level=1] [ref=f32e15]:
+                      - link "EP.221 8+9 與 AI：加密世界的兩種代理人 feat. BingX 亞太區顧問 Josh" [ref=f32e19] [cursor=pointer]:
+                        - /url: https://open.spotify.com/episode/582E4Uk7PDTwFfRPBsB9QG?go=1&sp_cid=55130686b5194be99325522c3d4da79a&utm_source=embed_player_p&utm_medium=desktop
+                    - heading "3月25日 哥！我塊步行了" [level=2] [ref=f32e21]:
+                      - generic [ref=f32e25]:
+                        - generic [ref=f32e26]: 3月25日
+                        - generic [aria-hidden] [ref=f32e27]: ·
+                        - link "哥！我塊步行了" [ref=f32e28] [cursor=pointer]:
+                          - /url: https://open.spotify.com/show/3belsSpylx0HvN6lw6Ej8t?go=1&sp_cid=55130686b5194be99325522c3d4da79a&utm_source=embed_player_p&utm_medium=desktop
+                    - button "在 Spotify 上儲存" [ref=f32e30] [cursor=pointer]
+                - alert [ref=f32e36]
+            - generic [ref=f31e417]:
+              - article [ref=f31e418]:
+                - heading [level=3] [ref=f31e422]:
+                  - link "EP.220 好久不見！2026 試錄集 feat. 功能醫學營養師 美寶" [ref=f31e423] [cursor=pointer]:
+                    - /url: https://abmedia.io/ep-220-functional-nutrition
+              - article [ref=f31e424]:
+                - heading [level=3] [ref=f31e428]:
+                  - link "EP.219 從銀行高管轉職幣圈 KOL 的真實心聲 feat.龜大" [ref=f31e429] [cursor=pointer]:
+                    - /url: https://abmedia.io/ep-219-kol-turtle-shawn
+              - article [ref=f31e430]:
+                - heading [level=3] [ref=f31e434]:
+                  - link "EP.217 美元穩定幣未來會如何演進？監管套利終將收斂？feat. 研究員 余哲安" [ref=f31e435] [cursor=pointer]:
+                    - /url: https://abmedia.io/how-will-usd-stablecoin-evolve
+              - article [ref=f31e436]:
+                - heading [level=3] [ref=f31e440]:
+                  - link "EP.213 川普大攪局：袋鼠市上沖下洗怎麼回事？feat. Alvin" [ref=f31e441] [cursor=pointer]:
+                    - /url: https://abmedia.io/ep-213-kangaroo-market-feat-alvin
+  - contentinfo [ref=f31e442]:
+    - generic [ref=f31e444]:
+      - link "鏈新聞 ABMedia" [ref=f31e447] [cursor=pointer]:
+        - /url: https://abmedia.io
+      - generic [ref=f31e449]:
+        - heading "鏈新聞ABMedia" [level=2] [ref=f31e450]
+        - paragraph [ref=f31e451]: 台灣最值得信賴的區塊鏈媒體「鏈新聞」，我們提供全球區塊鏈與加密貨幣的重要新聞與趨勢報告。「鏈新聞」是透過區塊鏈與加密貨幣重新認識世界的青年科技讀物。
+      - generic [ref=f31e452]:
+        - generic [ref=f31e453]:
+          - link "聯絡我們" [ref=f31e454] [cursor=pointer]:
+            - /url: mailto:market@abmedia.io
+          - link "加入我們" [ref=f31e456] [cursor=pointer]:
+            - /url: https://m.me/abmedia.io
+        - generic [ref=f31e459]:
+          - link [ref=f31e460] [cursor=pointer]:
+            - /url: https://reurl.cc/yZrO22
+          - link [ref=f31e462] [cursor=pointer]:
+            - /url: https://www.instagram.com/abmedia_io/
+          - link [ref=f31e464] [cursor=pointer]:
+            - /url: https://t.me/abmedia_news
+          - link [ref=f31e466] [cursor=pointer]:
+            - /url: https://www.youtube.com/channel/UC1_uEUh4pDPneECgJ8EW4Ow
+          - link [ref=f31e468] [cursor=pointer]:
+            - /url: https://twitter.com/ABMedia_Crypto
+    - generic [ref=f31e470]: Copyright© 2026 鏈新聞 ABMedia Co.,Ltd.
